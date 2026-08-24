@@ -1,0 +1,125 @@
+:root {
+  --fundo: #0f172a;
+  --painel: #1e293b;
+  --texto: #ffffff;
+  --cor-sucesso: #22c55e;
+  --cor-erro: #ef4444;
+  --cor-destaque: #3b82f6;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.game-container {
+  background-color: var(--painel);
+  border-radius: 16px;
+  padding: 24px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  text-align: center;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 10px;
+  color: #60a5fa;
+}
+
+/* Área de Sinalização em Vídeo/Imagem */
+.area-sinal {
+  margin-bottom: 20px;
+}
+
+.card-midia {
+  background-color: #334155;
+  border-radius: 12px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 12px;
+  border: 3px solid var(--cor-destaque);
+}
+
+.card-midia img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Opções Interativas */
+.area-opcoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.btn-opcao {
+  background-color: #334155;
+  color: var(--texto);
+  border: 2px solid transparent;
+  padding: 16px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-opcao:hover {
+  background-color: var(--cor-destaque);
+}
+
+/* Animações Visuais de Resposta (Substituem Efeitos Sonoros) */
+.alerta-visual {
+  height: 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.acerto-flash {
+  animation: flashVerde 0.5s ease-in-out;
+  color: var(--cor-sucesso);
+}
+
+.erro-flash {
+  animation: flashVermelho 0.5s ease-in-out;
+  color: var(--cor-erro);
+}
+
+@keyframes flashVerde {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+@keyframes flashVermelho {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+  100% { transform: translateX(0); }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafio dos Sinais - Jogo em Libras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game-container">
+    <header>
+      <h1>Desafio dos Sinais</h1>
+      <div class="hud">
+        <span id="fase-display">Fase: 1 / 3</span>
+        <span id="pontos-display">Pontos: 0</span>
+      </div>
+    </header>
+
+    <!-- Área de Feedback Visual (Substitui os sons de acerto/erro) -->
+    <div id="alerta-visual" class="alerta-visual" aria-live="polite"></div>
+
+    <!-- Área do Sinal em Libras (Pode ser GIF, Vídeo ou Imagem explicativa) -->
+    <section class="area-sinal">
+      <h2 id="instrucao">Qual é a palavra correta para este sinal?</h2>
+      <div class="card-midia">
+        <img id="imagem-sinal" src="" alt="Demonstração do sinal em Libras">
+      </div>
+    </section>
+
+    <!-- Opções de resposta em botões grandes -->
+    <section class="area-opcoes" id="container-opcoes">
+      <!-- Botões gerados via JavaScript -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
